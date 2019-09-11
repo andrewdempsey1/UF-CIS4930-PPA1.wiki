@@ -24,7 +24,9 @@ Shortest Distance
 Split the Tip
 ![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/splitTip-coverage.PNG)
 
+### Unit Testing and TDD Experience
 
+I think unit testing and TDD is a good way to develop with confidence and limit the amount of errors you experience down the road.  I think it would be useful in many scenarios of software development.  My experience is largely in development for a startup where we have very limited time and resources to create a working product and demonstrate functionality, so for me I don;t think TDD would be beneficial due to the time it would take away from feature development.  I think the benefits of spending twice as much time developing features, and then say after a demo come back to the code and add tests, is worth the risks.
 
 
 
