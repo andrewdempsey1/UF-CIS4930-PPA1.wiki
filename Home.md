@@ -8,3 +8,23 @@ My four functions follow the names given to them in the project description: bmi
 ### All Tests Passed
 
 ![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/all-tests.PNG)
+
+### Coverage Details 
+All functions were well above 85% code coverage
+
+BMI
+![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/bmi-coverage.PNG)
+
+Email Verifier
+![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/emailVerifier-coverage.PNG)
+
+Shortest Distance
+![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/shortestDistance-coverage.PNG)
+
+Split the Tip
+![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/splitTip-coverage.PNG)
+
+
+
+
+
