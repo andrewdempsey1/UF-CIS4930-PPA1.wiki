@@ -5,3 +5,6 @@ Since I chose to use NodeJS and npm for this assignment, I used jest for my test
 My four functions follow the names given to them in the project description: bmi is Body Mass Index, shortestDistance is Shortest Distance, emailVerifier is Email Verifier, and splitTip is Split the Tip.  My tests follow the same name of the JS functions except they end in ".test.js" rather than just ".js".
 
 
+### All Tests Passed
+
+![](all-tests.PNG)
