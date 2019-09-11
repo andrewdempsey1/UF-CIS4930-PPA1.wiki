@@ -31,10 +31,11 @@ Unit testing and TDD is a good way to develop with confidence and to limit the a
 ### Walkthrough of Test-First Cycle
 ![TestFirstCycle.mp4](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/TestFirstCycle.mp4)
 
+
 ### Program Walkthrough
 ![programWalkthrough.mp4](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/programWalkthrough.mp4)
 
-<video src="https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/programWalkthrough.mp4" width="320" height="200" controls preload></video>
+
 
 - Andrew Dempsey
 
