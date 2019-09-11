@@ -29,10 +29,10 @@ Split the Tip
 Unit testing and TDD is a good way to develop with confidence and to limit the amount of errors you experience down the road.  I think it would be useful in many different scenarios of software development.  My experience has largely been developing software in a startup environment where we have limited time and resources to create a working product and to demonstrate functionality. For this reason, I do not believe think TDD would be beneficial for initial product development due to the time it would take away from feature development.  I believe the benefits of spending twice as much time developing features and then adding tests after the fact outweigh the benefits of TDD.
 
 ### Walkthrough of Test-First Cycle
-![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/TestFirstCycle.mp4)
+![TestFirstCycle.mp4](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/TestFirstCycle.mp4)
 
 ### Program Walkthrough
-![](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/programWalkthrough.mp4)
+![programWalkthrough.mp4](https://github.com/andrewdempsey1/UF-CIS4930-PPA1/blob/master/programWalkthrough.mp4)
 
 
 - Andrew Dempsey
